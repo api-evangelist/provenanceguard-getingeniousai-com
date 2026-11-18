@@ -1,4 +1,4 @@
-# ProvenanceGuard (Ingenious AI)
+# ProvenanceGuard
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,152 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ProvenanceGuard (Ingenious AI) is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://provenanceguard.getingeniousai.com
+ProvenanceGuard offers a provenance survival kit for AI-generated media assets. It provides signed provenance assertions embedded in assets, registers their fingerprints, and supplies public verification pages. The service monitors assets across platforms, re‑checks survivability after transformations, and delivers evidence packs for compliance with regulations such as the EU AI Act. Free tier secures a single asset, while paid plans add deeper survival checks, bulk verification APIs, and export of compliance documentation.
+
+**Areas:** Company · AI · Provenance · Media · Compliance
+
+## ProvenanceGuard on APIs.io
+
+Everything profiled for ProvenanceGuard is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/provenanceguard-getingeniousai-com/](https://apis.io/providers/provenanceguard-getingeniousai-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (26)
+
+- [ADMT API](https://apis.io/apis/provenanceguard-getingeniousai-com/admt-api/) — Automated Decision-Making Notice Kit API.
+- [ProvenanceGuard Assets API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-assets-api/) — The Assets API from ProvenanceGuard — 4 operation(s) for assets.
+- [ProvenanceGuard Bulk Verify API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-bulk-verify-api/) — The Bulk Verify API from ProvenanceGuard — 1 operation(s) for bulk verify.
+- [ProvenanceGuard C0ce97bcb117f87d1277cc2ee3af47ef.txt API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-c0ce97bcb117f87d1277cc2ee3af47ef-txt-api/) — The C0ce97bcb117f87d1277cc2ee3af47ef.txt API from ProvenanceGuard — 1 operation(s) for c0ce97bcb117f87d1277cc2ee3af47ef.txt.
+- [ProvenanceGuard Contact API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-contact-api/) — The Contact API from ProvenanceGuard — 1 operation(s) for contact.
+- [ProvenanceGuard Crypto Checkout API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-crypto-checkout-api/) — The Crypto Checkout API from ProvenanceGuard — 1 operation(s) for crypto checkout.
+- [ProvenanceGuard Guides API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-guides-api/) — The Guides API from ProvenanceGuard — 2 operation(s) for guides.
+- [ProvenanceGuard Healthz API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-healthz-api/) — The Healthz API from ProvenanceGuard — 1 operation(s) for healthz.
+- [ProvenanceGuard Lineage API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-lineage-api/) — The Lineage API from ProvenanceGuard — 5 operation(s) for lineage.
+- [ProvenanceGuard Llms.txt API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-llms-txt-api/) — The Llms.txt API from ProvenanceGuard — 1 operation(s) for llms.txt.
+- [ProvenanceGuard Owner API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-owner-api/) — The Owner API from ProvenanceGuard — 12 operation(s) for owner.
+- [ProvenanceGuard Paypal Manual Confirm API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-paypal-manual-confirm-api/) — The Paypal Manual Confirm API from ProvenanceGuard — 1 operation(s) for paypal manual confirm.
+- [ProvenanceGuard Paypal Manual Info API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-paypal-manual-info-api/) — The Paypal Manual Info API from ProvenanceGuard — 1 operation(s) for paypal manual info.
+- [ProvenanceGuard Pricing API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-pricing-api/) — The Pricing API from ProvenanceGuard — 1 operation(s) for pricing.
+- [ProvenanceGuard Pro Interest API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-pro-interest-api/) — The Pro Interest API from ProvenanceGuard — 1 operation(s) for pro interest.
+- [ProvenanceGuard Provenance Guard API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-provenanceguard-api/) — The ProvenanceGuard API from ProvenanceGuard — 1 operation(s) for provenanceguard.
+- [ProvenanceGuard Rail Webhook API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-rail-webhook-api/) — The Rail Webhook API from ProvenanceGuard — 1 operation(s) for rail webhook.
+- [ProvenanceGuard Recover API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-recover-api/) — The Recover API from ProvenanceGuard — 2 operation(s) for recover.
+- [ProvenanceGuard Robots.txt API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-robots-txt-api/) — The Robots.txt API from ProvenanceGuard — 1 operation(s) for robots.txt.
+- [ProvenanceGuard Second Visit API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-second-visit-api/) — The Second Visit API from ProvenanceGuard — 1 operation(s) for second visit.
+- [ProvenanceGuard Sitemap.xml API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-sitemap-xml-api/) — The Sitemap.xml API from ProvenanceGuard — 1 operation(s) for sitemap.xml.
+- [ProvenanceGuard Static API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-static-api/) — The Static API from ProvenanceGuard — 1 operation(s) for static.
+- [ProvenanceGuard Terms API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-terms-api/) — The Terms API from ProvenanceGuard — 1 operation(s) for terms.
+- [ProvenanceGuard Usage API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-usage-api/) — The Usage API from ProvenanceGuard — 1 operation(s) for usage.
+- [ProvenanceGuard Vault API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-vault-api/) — The Vault API from ProvenanceGuard — 6 operation(s) for vault.
+- [ProvenanceGuard Verify API](https://apis.io/apis/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-verify-api/) — The Verify API from ProvenanceGuard — 3 operation(s) for verify.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ProvenanceGuard Agentic Access](https://apis.io/agentic-access/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Body_create_asset_assets_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-create-asset-assets-post/)
+- [Body_lineage_create_lineage_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-lineage-create-lineage-post/)
+- [Body_lineage_external_lineage__public_id__external_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-lineage-external-lineage-public-id-external-post/)
+- [Body_vault_battery_vault__sid__battery_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-vault-battery-vault-sid-battery-post/)
+- [Body_vault_create_system_vault_systems_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-vault-create-system-vault-systems-post/)
+- [Body_verify_page_verify__public_id__get](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-verify-page-verify-public-id-get/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Provenanceguard Getingeniousai Com Context](https://apis.io/jsonld/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ProvenanceGuard API Rules](https://apis.io/rules/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ProvenanceGuard Authentication](https://apis.io/security/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-authentication/)
+- [ProvenanceGuard Domain Security](https://apis.io/security/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ProvenanceGuard Plans Pricing](https://apis.io/plans/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://provenanceguard.getingeniousai.com)
+- [Documentation](https://provenanceguard.getingeniousai.com/openapi.json)
+- [Getting started](https://provenanceguard.getingeniousai.com/guides)
+- [Pricing](https://provenanceguard.getingeniousai.com/pricing)
+- [Support](https://provenanceguard.getingeniousai.com/contact)
+- [Terms of service](https://provenanceguard.getingeniousai.com/terms)
+
+## API Evangelist rating
+
+**Kin Score 51.7** — developing · rubric 0.27.0 · scored 2026-11-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 49.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 44.5 |
+| Access clarity | 62.6 |
+
+**Agent readiness 35.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 19.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/provenanceguard-getingeniousai-com/](https://apis.io/providers/provenanceguard-getingeniousai-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ProvenanceGuard: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/provenanceguard-getingeniousai-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
