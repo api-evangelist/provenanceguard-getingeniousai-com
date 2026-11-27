@@ -111,13 +111,18 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ProvenanceGuard Agentic Access](https://apis.io/agentic-access/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
+- [Body_api_recover_api_v1_recover_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-api-recover-api-v1-recover-post/)
 - [Body_create_asset_assets_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-create-asset-assets-post/)
 - [Body_lineage_create_lineage_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-lineage-create-lineage-post/)
 - [Body_lineage_external_lineage__public_id__external_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-lineage-external-lineage-public-id-external-post/)
+- [Body_owner_license_keys_page_owner_license_keys_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-owner-license-keys-page-owner-license-keys-post/)
+- [Body_owner_mint_owner_mint_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-owner-mint-owner-mint-post/)
+- [Body_owner_revoke_owner_revoke_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-owner-revoke-owner-revoke-post/)
+- [Body_recover_lookup_recover_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-recover-lookup-recover-post/)
 - [Body_vault_battery_vault__sid__battery_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-vault-battery-vault-sid-battery-post/)
 - [Body_vault_create_system_vault_systems_post](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-vault-create-system-vault-systems-post/)
 - [Body_verify_page_verify__public_id__get](https://apis.io/schemas/provenanceguard-getingeniousai-com/provenanceguard-getingeniousai-com-body-verify-page-verify-public-id-get/)
@@ -160,16 +165,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.7** — developing · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 51.3** — developing · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 49.0 |
+| Discoverability | 76.8 |
+| Contract quality | 53.2 |
 | Contract governance | 79.1 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 44.5 |
-| Access clarity | 62.6 |
+| Access clarity | 50.6 |
 
 **Agent readiness 35.4** — agent-ready
 
